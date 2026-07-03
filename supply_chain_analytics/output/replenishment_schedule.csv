@@ -1,0 +1,4 @@
+product_id,product_name,warehouse_id,warehouse_name,recommended_order_qty,avg_lead_time_days,suggested_order_date,expected_arrival_date,priority
+P002,Product 2,W03,East Distribution Center,856.0,8.6,2026-07-03,2026-07-11,MEDIUM
+P002,Product 2,W04,West Distribution Center,2001.0,8.6,2026-07-03,2026-07-11,MEDIUM
+P007,Product 7,W05,Central Distribution Center,900.0,10.5,2026-07-03,2026-07-13,MEDIUM

@@ -1,0 +1,9 @@
+supplier_id,supplier_name,region,country,reliability_tier
+S01,Supplier A,North,USA,C
+S02,Supplier B,South,China,C
+S03,Supplier C,East,China,B
+S04,Supplier D,West,USA,C
+S05,Supplier E,Central,Germany,A
+S06,Supplier F,North,China,A
+S07,Supplier G,South,China,A
+S08,Supplier H,East,USA,A

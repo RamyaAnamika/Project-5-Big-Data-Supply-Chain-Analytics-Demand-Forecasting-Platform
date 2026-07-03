@@ -1,0 +1,9 @@
+supplier_id,supplier_name,region,reliability_tier,total_orders,avg_lead_time_days,on_time_delivery_pct,avg_unit_cost,total_units_ordered
+S05,Supplier E,Central,A,105,3.64,95.24,252.97,35491
+S08,Supplier H,East,A,315,3.48,92.7,156.22,111269
+S06,Supplier F,North,A,315,3.54,89.84,38.77,104060
+S07,Supplier G,South,A,210,3.61,89.52,156.99,73752
+S03,Supplier C,East,B,525,7.52,79.24,123.59,188011
+S01,Supplier A,North,C,630,13.53,57.46,101.56,218477
+S04,Supplier D,West,C,630,13.62,56.51,86.32,218856
+S02,Supplier B,South,C,420,13.44,49.52,117.32,147235

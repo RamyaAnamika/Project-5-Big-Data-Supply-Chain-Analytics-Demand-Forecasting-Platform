@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,region,capacity_units
+W01,North Distribution Center,North,16226
+W02,South Distribution Center,South,11152
+W03,East Distribution Center,East,18147
+W04,West Distribution Center,West,9585
+W05,Central Distribution Center,Central,11943

@@ -1,0 +1,16 @@
+product_id,product_name,category,unit_cost,unit_price
+P001,Product 1,Home & Kitchen,234.95,444.04
+P002,Product 2,Toys,5.19,8.2
+P003,Product 3,Grocery,248.09,450.52
+P004,Product 4,Toys,156.28,266.96
+P005,Product 5,Toys,154.86,243.18
+P006,Product 6,Apparel,6.73,8.8
+P007,Product 7,Grocery,10.65,19.87
+P008,Product 8,Grocery,133.57,218.78
+P009,Product 9,Grocery,102.97,157.67
+P010,Product 10,Toys,16.43,21.52
+P011,Product 11,Home & Kitchen,243.57,350.38
+P012,Product 12,Grocery,62.03,89.61
+P013,Product 13,Toys,27.2,46.51
+P014,Product 14,Apparel,156.5,260.73
+P015,Product 15,Home & Kitchen,98.7,177.65
